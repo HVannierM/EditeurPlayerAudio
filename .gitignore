@@ -1,32 +1,46 @@
-# Prerequisites
-*.d
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
+# Compiled files
+*.exe
 *.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exp
 *.lib
 
-# Executables
-*.exe
-*.out
-*.app
+# IntelliSense
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+
+# Temporary
+*.tmp
+*.log
+ipch/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Generated audio
+*.wav
+!resources/*.wav
+
+# vcpkg
+vcpkg/
+!vcpkg.json
